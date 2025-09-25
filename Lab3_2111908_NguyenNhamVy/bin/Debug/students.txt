@@ -1,0 +1,4 @@
+2111908|Nguyễn Nhâm|Vỹ|07/12/2002|Nam|K21|068202004|0987654321|Sang3|Mạng máy tính;Lập trình CSDL
+2010101|Trần Văn|A|01/10/2002|Nam|K20|987654321|0123456789|Quận 1, TP.HCM|
+2111907|dsadsad|dsadsa|25/09/2005|Nam|K21|075123456|1020437904|dsadsadsada|
+2111859|Tiêu Quang|Lộc|01/10/2002|Nam|K46|456789567|4589632158|Sang3|Mạng máy tính;Hệ điều hành;Lập trình CSDL

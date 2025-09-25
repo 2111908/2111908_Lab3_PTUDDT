@@ -1,0 +1,10 @@
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.csprojAssemblyReference.cache
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.Properties.Resources.resources
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.csproj.GenerateResource.cache
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.csproj.CoreCompileInputs.cache
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\bin\Debug\Lab3_2111908_NguyenNhamVy.exe.config
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\bin\Debug\Lab3_2111908_NguyenNhamVy.exe
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\bin\Debug\Lab3_2111908_NguyenNhamVy.pdb
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.exe
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.pdb
+D:\Lab3_2111908\Lab3_2111908_NguyenNhamVy\obj\Debug\Lab3_2111908_NguyenNhamVy.Form1.resources
